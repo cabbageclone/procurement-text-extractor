@@ -1,0 +1,29 @@
+From: SAP Workflow <sap.workflow@example.com>
+Subject: Purchase requisitions awaiting your release
+Sent: Wed 09/12/2026 08:15
+
+Please review the following purchase requisitions.
+
+|------------------------------------------------------------------------------|
+|PurchReq   Item  Description / Details                      Quantity          |
+|------------------------------------------------------------------------------|
+|   Oscilloscope probe 200 MHz                                                 |
+|  0010045933 00010    4 PC       Plant 1000   Deliv. 15.01.2027               |
+|PR Type ZMRO      Purch.Grp P12   Acct.Assgmt K                                |
+|Changed  D 08.12.2026   RCOSTA   1                                            |
+|------------------------------------------------------------------------------|
+|   Annual maintenance - press line 3                                          |
+|  0010045920 00010    1 AU       Plant 1000   Deliv. 15.01.2027               |
+|PR Type ZSRV     Purch.Grp P12   Acct.Assgmt K                                |
+| Desired Vendor     300512     Prensas Tecnicas SA                            |
+|Changed  D 08.12.2026   AMARTINS   1                                          |
+|------------------------------------------------------------------------------|
+|   Bench vice 150 mm
+|  0010045960 00010    1 PC       Plant 1000   Deliv. 15.01.2027
+|PR Type ZSTD      Purch.Grp P12   Acct.Assgmt K
+| Desired Vendor     300145     Ferramentas Norte Lda
+|Changed  D 08.12.2026   JSILVA   1
+|------------------------------------------------------------------------------|
+
+Release in SAP via transaction ME54N.
+This message was generated automatically.

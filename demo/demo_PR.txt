@@ -1,0 +1,42 @@
+From: SAP Workflow <sap.workflow@example.com>
+Subject: Purchase requisitions awaiting your release
+Sent: Wed 09/12/2026 08:15
+
+Please review the following purchase requisitions.
+
+|------------------------------------------------------------------------------|
+|PurchReq   Item  Description / Details                      Quantity          |
+|------------------------------------------------------------------------------|
+|   Torque wrench 20-100 Nm, calibrated                                        |
+|  0010045871 00010    1 PC       Plant 1000   Deliv. 15.01.2027               |
+|PR Type ZMRO      Purch.Grp P12   Acct.Assgmt K                                |
+| Desired Vendor     300145     Ferramentas Norte Lda                          |
+|Changed  D 08.12.2026   JSILVA   1                                            |
+|------------------------------------------------------------------------------|
+|   Socket set 1/2 inch, 24 pcs                                                |
+|  0010045871 00020    2 PC       Plant 1000   Deliv. 15.01.2027               |
+|PR Type ZMRO      Purch.Grp P12   Acct.Assgmt K                                |
+| Desired Vendor     300145     Ferramentas Norte Lda                          |
+|Changed  D 08.12.2026   JSILVA   1                                            |
+|------------------------------------------------------------------------------|
+|   Safety gloves EN388 size 9                                                 |
+|  0010045902 00010    50 PR      Plant 1000   Deliv. 15.01.2027               |
+|PR Type ZSTD      Purch.Grp P12   Acct.Assgmt K                                |
+| Desired Vendor     300377     ProtecSafe Iberia SA                           |
+|Changed  D 08.12.2026   AMARTINS   1                                          |
+|------------------------------------------------------------------------------|
+|   Label printer ribbons 110mm                                                |
+|  0010045948 00010    10 PC      Plant 1000   Deliv. 15.01.2027               |
+|PR Type ZSTD      Purch.Grp P12   Acct.Assgmt K                                |
+| Desired Vendor     300221     Etiquetas Minho Lda                            |
+|Changed  D 08.12.2026   PFERREIRA   1                                         |
+|------------------------------------------------------------------------------|
+|   Label printer cleaning kit                                                 |
+|  0010045948 00020    1 PC       Plant 1000   Deliv. 15.01.2027               |
+|PR Type ZSTD      Purch.Grp P12   Acct.Assgmt K                                |
+| Desired Vendor     300290     Office Supply Center                           |
+|Changed  D 08.12.2026   PFERREIRA   1                                         |
+|------------------------------------------------------------------------------|
+
+Release in SAP via transaction ME54N.
+This message was generated automatically.

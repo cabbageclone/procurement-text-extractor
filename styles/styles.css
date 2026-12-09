@@ -1,0 +1,281 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap');
+
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    background-color: #f4f4f9;
+    margin: 0;
+    padding: 20px;
+    color: #333;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+}
+
+h1, h2 {
+    text-align: center;
+    background: linear-gradient(to right, #0a23ca, #4a90e2);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-bottom: 20px;
+}
+
+textarea {
+    width: 100%;
+    max-width: 600px;
+    height: 150px;
+    padding: 10px;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    font-size: 16px;
+    margin: 0 auto;
+    display: block;
+    resize: vertical;
+}
+
+.button-container {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin: 20px auto;
+}
+
+button {
+    padding: 10px 20px;
+    background-color: #0a23ca;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: #081a9e;
+}
+
+table {
+    width: 100%;
+    max-width: 800px;
+    margin: 20px auto;
+    border-collapse: collapse;
+    background-color: white;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+th, td {
+    padding: 12px 15px;
+    text-align: left;
+}
+
+th {
+    background-color: #0a23ca;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    user-select: none;
+}
+
+th:hover {
+    background-color: #081a9e;
+}
+
+tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+tr:hover {
+    background-color: #f1f1f1;
+}
+
+td {
+    border-bottom: 1px solid #ddd;
+}
+
+@media (max-width: 600px) {
+    textarea {
+        width: 90%;
+    }
+
+    table {
+        font-size: 14px;
+    }
+
+    .button-container {
+        flex-direction: column;
+        align-items: center;
+    }
+}
+
+/* Add a black background color to the top navigation */
+.topnav {
+  background-color: #0a23ca;
+  overflow: hidden;
+  width: 100vw; /* Full viewport width */
+  margin: 0; /* Remove any spacing */
+  border-radius: 0; /* Ensures there are no rounded corners */
+  font-family: 'Montserrat', sans-serif;
+}
+
+
+
+/* Style the links inside the navigation bar */
+.topnav a {
+  float: left;
+  color: #fff;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+  font-size: 17px;
+}
+
+/* Change the color of links on hover */
+.topnav a:hover {
+  background-color: #081a9e;
+  color: white;
+}
+
+/* Add a color to the active/current link */
+.topnav a.active {
+  background-color: #0a23ca;
+  color: white;
+}
+
+/* Overall body colors */
+body.halloween-theme {
+    background-color: #1a1a1a;
+    color: #ff7518; /* general text color */
+}
+
+/* Navbar */
+body.halloween-theme .topnav {
+    background-color: #ff7518; /* orange */
+}
+
+body.halloween-theme .topnav a {
+    color: #fff;
+}
+
+body.halloween-theme .topnav a:hover {
+    background-color: #e65c00; /* darker orange on hover */
+}
+
+/* Headings */
+body.halloween-theme h1,
+body.halloween-theme h2 {
+    background: linear-gradient(to right, #ff7518, #ff4500); /* gradient orange/red */
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* Buttons */
+body.halloween-theme button {
+    background-color: #ff7518;
+    color: #fff;
+}
+
+body.halloween-theme button:hover {
+    background-color: #e65c00;
+}
+
+/* Tables */
+body.halloween-theme table {
+    background-color: #333;
+    color: #ff7518;
+}
+
+body.halloween-theme th {
+    background-color: #ff7518;
+    color: #fff;
+}
+
+body.halloween-theme tr:nth-child(even) {
+    background-color: #444;
+}
+
+body.halloween-theme tr:hover {
+    background-color: #555;
+}
+
+/* Active navbar link during Halloween */
+body.halloween-theme .topnav a.active {
+    background-color: #ff7518; /* spooky orange */
+    color: #fff;               /* white text */
+}
+
+/* Optional: hover effect for active link */
+body.halloween-theme .topnav a.active:hover {
+    background-color: #e65c00; /* darker orange on hover */
+}
+
+
+/* Christmas Theme */
+body.christmas-theme {
+    background-color: #e6f2ff; /* light snowy background */
+    color: #006400; /* dark green text */
+}
+
+/* Navbar */
+body.christmas-theme .topnav {
+    background-color: #006400; /* dark green navbar */
+}
+
+body.christmas-theme .topnav a {
+    color: #fff; /* white links */
+}
+
+body.christmas-theme .topnav a:hover {
+    background-color: #228B22; /* lighter green on hover */
+}
+
+/* Active navbar link */
+body.christmas-theme .topnav a.active {
+    background-color: #B22222; /* festive red */
+    color: #fff;
+}
+
+body.christmas-theme .topnav a.active:hover {
+    background-color: #8B0000; /* darker red */
+}
+
+/* Headings */
+body.christmas-theme h1,
+body.christmas-theme h2 {
+    background: linear-gradient(to right, #B22222, #006400); /* red to green gradient */
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* Buttons */
+body.christmas-theme button {
+    background-color: #B22222; /* red buttons */
+    color: #fff;
+}
+
+body.christmas-theme button:hover {
+    background-color: #8B0000; /* darker red on hover */
+}
+
+/* Tables */
+body.christmas-theme table {
+    background-color: #fffaf0; /* warm white table */
+    color: #006400;
+}
+
+body.christmas-theme th {
+    background-color: #006400; /* green headers */
+    color: #fff;
+}
+
+body.christmas-theme tr:nth-child(even) {
+    background-color: #f0fff0; /* very light green */
+}
+
+body.christmas-theme tr:hover {
+    background-color: #e0ffe0; /* subtle hover green */
+}

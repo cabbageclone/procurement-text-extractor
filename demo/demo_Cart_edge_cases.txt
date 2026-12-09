@@ -1,0 +1,28 @@
+Shopping cart	Office supplies December
+Shopping cart ID	1000873341
+Ordered on	02.12.2026
+Orderer	Ribeiro, Ana
+Total net	1.248,90 €
+
+Shopping cart	Lab consumables
+Shopping cart ID	1000873500
+Ordered on	05.12.2026
+Orderer	Lopes, Tiago
+
+Shopping cart	Spare parts line 4
+Shopping cart ID	1000873402
+Ordered on	04.12.2026
+Orderer	Gomes, Rita
+Total net	€ 7,530.00
+
+Shopping cart
+Shopping cart
+Workshop tools Q1
+Shopping cart ID
+1000874010
+Ordered on
+08.12.2026
+Orderer
+Martins, Hugo
+Total net
+EUR 2 340,50

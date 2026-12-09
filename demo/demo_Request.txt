@@ -1,0 +1,10 @@
+Procurement requests - worklist
+Applicant	Procurement no.	Status	Description
+			Oliveira, Marta, (Purchasing)	Plant North
+2026/004512	In approval	Ergonomic office chairs	Floor 2 open space
+			Santos, Rui Miguel, (Purchasing)	Plant North
+2026/004530	In approval	Laptop docking stations	USB-C, 6 units
+			Almeida, Joana, (Purchasing)	Plant North
+2026/004547	Draft	Training: Lean Six Sigma Green Belt
+			Carvalho, Pedro, (Purchasing)	Plant North
+2026/004561	In approval	Calibration service	CMM measuring machine	Annual

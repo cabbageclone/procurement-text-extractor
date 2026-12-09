@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Procurement Text Extractor</title>
+    <link rel="stylesheet" href="styles/styles.css">
+
+    
+</head>
+<body>
+	<div class="topnav">
+		<a class="active" href="#home">Home</a>
+		<a onclick="toggleExtractor()">PR Extraction</a>
+		<a onclick="toggleExtractorRequests()">Request Extraction</a>
+		<a onclick="toggleExtractorCart()">Cart Extraction</a>
+	</div>
+	
+    <div id="extractor" style="display: none">
+        <h1>PR Extractor</h1>
+        <textarea id="userInput" placeholder="Paste your text here..."></textarea>
+        <div class="button-container">
+            <button onclick="processText()">Create List</button>
+            <button onclick="copyTableToClipboard('resultTablePR')">Copy Table to Clipboard</button>
+        </div>
+        <h2>Results</h2>
+        <table id="resultTablePR">
+            <thead>
+                <tr>
+                    <th onclick="sortTable(0,'resultTablePR')">Number</th>
+                    <th onclick="sortTable(1,'resultTablePR')">Supplier ID</th>
+                    <th onclick="sortTable(2,'resultTablePR')">Supplier Name</th>
+                    <th onclick="sortTable(3,'resultTablePR')">Description</th>
+					<th onclick="sortTable(4,'resultTablePR')">Username</th>
+                </tr>
+            </thead>
+            <tbody></tbody>
+        </table>
+    </div>
+
+	<div id="requestExtractor" style="display: none">
+        <h1>Request Extractor</h1>
+        <textarea id="userInputRequest" placeholder="Paste your text here..."></textarea>
+        <div class="button-container">
+            <button onclick="processTextRequests()">Create List</button>
+            <button onclick="copyTableToClipboard('resultTableRequest')">Copy Table to Clipboard</button>
+        </div>
+        <h2>Results</h2>
+        <table id="resultTableRequest">
+            <thead>
+                <tr>
+                    <th onclick="sortTable(0,'resultTableRequest')">Applicant</th>
+                    <th onclick="sortTable(1,'resultTableRequest')">Procurement no.</th>
+                    <th onclick="sortTable(2,'resultTableRequest')">Description</th>                
+                </tr>
+            </thead>
+            <tbody></tbody>
+        </table>
+    </div>
+	
+		<div id="cartExtractor" style="display: none">
+        <h1>Cart Extractor</h1>
+        <textarea id="userInputCart" placeholder="Paste your text here..."></textarea>
+        <div class="button-container">
+            <button onclick="processTextCart()">Create List</button>
+            <button onclick="copyTableToClipboard('resultTableCart')">Copy Table to Clipboard</button>
+        </div>
+        <h2>Results</h2>
+        <table id="resultTableCart">
+            <thead>
+                <tr>
+                    <th onclick="sortTable(0,'resultTableCart')">Orderer</th>
+                    <th onclick="sortTable(1,'resultTableCart')">Shopping cart ID</th>
+                    <th onclick="sortTable(2,'resultTableCart')">Shopping cart</th>
+                    <th onclick="sortTable(3,'resultTableCart')">Total net</th>   					
+                </tr>
+            </thead>
+            <tbody></tbody>
+        </table>
+    </div>
+
+	<script>
+	const today = new Date();
+	const month = today.getMonth() + 1;
+	const day = today.getDate();
+	if (month === 10 && day === 31) {
+		document.body.classList.add('halloween-theme');
+	}
+	
+	// Christmas: Dec 1-26
+	if (month === 12 && day >= 1 && day <= 26) {
+		document.body.classList.add('christmas-theme');
+	}
+	</script>
+    <script src="scripts/main.js"></script>
+	<script src="scripts/prExtraction.js"></script>
+	<script src="scripts/requestExtraction.js"></script>
+	<script src="scripts/cartExtraction.js"></script>
+</body>
+</html>

@@ -1,0 +1,12 @@
+2026/004599	In approval	Cable ties
+			Sá-Pereira, Inês, (Purchasing)	Plant North
+2026/004600	In approval	Pneumatic fittings	Line 2
+			Costa Silva, Rui, (Maintenance)	Plant North
+2026/004601	In approval	Hydraulic hoses
+			D'Almeida, João, (Logistics)	Plant North
+2026/004602	Draft	Pallet jack
+			Ferreira, Ana, (Purchasing)	Plant North
+2026/004603	Draft	Drill bits 1/2	12 units
+			Nunes, Sara, (Quality)	Plant North
+2026/004610	Draft	Gauge blocks
+2026/004611	Draft	Feeler gauges	Set of 20

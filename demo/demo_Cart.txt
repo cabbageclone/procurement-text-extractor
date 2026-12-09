@@ -1,0 +1,23 @@
+Shopping cart	Office supplies December
+Status	Awaiting approval
+Shopping cart ID	1000873341
+Ordered on	02.12.2026
+Orderer	Ribeiro, Ana
+Company code	1000
+Total net	€1,248.90
+
+Shopping cart	Spare parts line 4
+Status	Awaiting approval
+Shopping cart ID	1000873402
+Ordered on	04.12.2026
+Orderer	Lopes, Tiago
+Company code	1000
+Total net	€ 7,530.00
+
+Shopping cart	Team event catering
+Status	Awaiting approval
+Shopping cart ID	1000873455
+Ordered on	07.12.2026
+Orderer	Sousa, Catarina
+Company code	1000
+Total net	€560.25
