@@ -11,7 +11,8 @@ requisitions arrived in IBM Lotus Notes, and the team logged them in an Excel tr
 To do that, someone had to read each notification and split it by hand: find the
 requisition number, work out which items belonged to the same PO and vendor, write them as
 one entry such as `10045871/10/20`, then retype supplier, description and requester into
-the right columns. It was slow, repetitive and easy to get wrong.
+the right columns. The team of three to four people usually spent half a day on this. It
+was slow, repetitive and easy to get wrong.
 
 Lotus has a feature that copies a notification's text to the clipboard, so I wrote a page
 that takes that text and does the splitting. I collected real notifications, mapped the
