@@ -4,7 +4,26 @@ A small browser tool that turns text copied out of procurement systems into clea
 sortable tables, ready to paste into an Excel tracker. No build step, no server, no
 dependencies: open `index.html` in a browser.
 
-I built it to replace a daily copy-and-retype routine. It has three extractors:
+## Background
+
+I built this on my own, without AI assistance, while working in procurement. Purchase
+requisitions arrived in IBM Lotus Notes, and the team logged them in an Excel tracker.
+To do that, someone had to read each notification and split it by hand: find the
+requisition number, work out which items belonged to the same PO and vendor, write them as
+one entry such as `10045871/10/20`, then retype supplier, description and requester into
+the right columns. It was slow, repetitive and easy to get wrong.
+
+Lotus has a feature that copies a notification's text to the clipboard, so I wrote a page
+that takes that text and does the splitting. I collected real notifications, mapped the
+layouts and their variations, and wrote and refined regular expressions against them in an
+online regex tester until they handled the edge cases (missing vendor lines, trimmed lines,
+document types to skip). Colleagues then only had to paste the text in, press a button and
+paste the result into the tracker. I later added the same for procurement request
+worklists and for shopping carts from the Easy2Buy platform.
+
+## What it does
+
+It has three extractors:
 
 | Tab | Input | Output columns |
 | --- | --- | --- |
@@ -20,6 +39,39 @@ I built it to replace a daily copy-and-retype routine. It has three extractors:
 3. Click a column header to sort; click again to reverse.
 4. **Copy Table to Clipboard** produces tab-separated rows laid out for the tracker sheet
    (column mapping in `EXPORT_LAYOUTS` in `scripts/main.js`), so they paste straight into Excel.
+
+## Example
+
+All data below is fictional. This is part of what you get when copying a notification out
+of Lotus (the full file is [`demo/demo_PR.txt`](demo/demo_PR.txt)):
+
+```
+|   Torque wrench 20-100 Nm, calibrated                                        |
+|  0010045871 00010    1 PC       Plant 1000   Deliv. 15.01.2027               |
+|PR Type ZMRO      Purch.Grp P12   Acct.Assgmt K                                |
+| Desired Vendor     300145     Ferramentas Norte Lda                          |
+|Changed  D 08.12.2026   JSILVA   1                                            |
+|------------------------------------------------------------------------------|
+|   Socket set 1/2 inch, 24 pcs                                                |
+|  0010045871 00020    2 PC       Plant 1000   Deliv. 15.01.2027               |
+|PR Type ZMRO      Purch.Grp P12   Acct.Assgmt K                                |
+| Desired Vendor     300145     Ferramentas Norte Lda                          |
+|Changed  D 08.12.2026   JSILVA   1                                            |
+|------------------------------------------------------------------------------|
+|   Safety gloves EN388 size 9                                                 |
+|  0010045902 00010    50 PR      Plant 1000   Deliv. 15.01.2027               |
+|PR Type ZSTD      Purch.Grp P12   Acct.Assgmt K                                |
+| Desired Vendor     300377     ProtecSafe Iberia SA                           |
+|Changed  D 08.12.2026   AMARTINS   1                                          |
+```
+
+After **Create List**, the two items of requisition 10045871 share a vendor, so they
+become one row:
+
+| Number | Supplier ID | Supplier name | Description | Username |
+| --- | --- | --- | --- | --- |
+| 10045871/10/20 | 300145 | Ferramentas Norte Lda | Torque wrench 20-100 Nm, calibrated / Socket set 1/2 inch, 24 pcs | JSILVA |
+| 10045902/10 | 300377 | ProtecSafe Iberia SA | Safety gloves EN388 size 9 | AMARTINS |
 
 ## What the parsers handle
 
@@ -47,8 +99,9 @@ file in `demo/`, plus a few extra cases in `tests/fixtures/`.
 
 ## Sample data
 
-Everything in `demo/` and `tests/fixtures/` is synthetic: names, part numbers, suppliers
-and requisition numbers are invented. The layouts were reconstructed from the parsers.
+Everything in `demo/`, `tests/fixtures/` and this README is fictional: names, part
+numbers, suppliers and requisition numbers are invented. No real company data is included.
+The layouts were reconstructed from the parsers.
 
 ## Structure
 
